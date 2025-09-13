@@ -1,0 +1,21 @@
+{
+  "name": "tokyo-retro",
+  "displayName": "Tokyo Retro",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tokyo Retro",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tokyo-retro-color-theme.json"
+      }
+    ]
+  }
+}
